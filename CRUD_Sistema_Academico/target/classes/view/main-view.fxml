@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="br.com.seuapp.crud_sistema_academico.controller.MainController">
+   <children>
+      <Label style="-fx-background-color: #0D1C4A;" text="                                      Cadastro" textAlignment="CENTER" textFill="WHITE" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <MenuBar layoutX="-15.0" layoutY="35.0" style="-fx-background-color: #D6E5F2;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+        <menus>
+            <Menu text="Curso">
+                <items>
+                    <MenuItem text="Cursos" onAction="#abrirTelaCursos" />
+                </items>
+            </Menu>
+
+            <Menu text="Disciplina">
+                <items>
+                    <MenuItem text="Disciplinas" onAction="#abrirTelaDisciplinas" />
+                </items>
+            </Menu>
+
+            <Menu text="Professor">
+                <items>
+                    <MenuItem text="Professores" onAction="#abrirTelaProfessores" />
+                </items>
+            </Menu>
+
+            <Menu text="Turma">
+                <items>
+                    <MenuItem text="Turmas" onAction="#abrirTelaTurmas" />
+                </items>
+            </Menu>
+        </menus>
+      </MenuBar>
+      <Label layoutX="72.0" layoutY="165.0" prefHeight="84.0" prefWidth="457.0" text="Bem Vindo ao Sitema de Cadastro!" textFill="#0d1c4a">
+         <font>
+            <Font size="29.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
